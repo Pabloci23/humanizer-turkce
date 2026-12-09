@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-label="Önce ve sonra: yapay zekâ metni doğal Türkçeye çevrilir">
+  <style>
+    text{font-family:'DejaVu Sans','Helvetica Neue',Arial,sans-serif}
+    .lab{font-size:15px;font-weight:700;letter-spacing:.12em}
+    .t{font-size:23px;fill:#e8eefc}
+    .bad{fill:#ff8fa3}
+  </style>
+  <rect width="1200" height="470" rx="18" fill="#0b1220"/>
+  <rect x="30" y="30" width="1140" height="190" rx="14" fill="#1c1119" stroke="#5a1f2e"/>
+  <text class="lab" x="60" y="70" fill="#ff5470">ÖNCE · YAPAY ZEKÂ DİLİ</text>
+  <text class="t" x="60" y="118">Sizi, ağ altyapımızda <tspan class="bad" text-decoration="underline">gerçekleştirdiğimiz</tspan> güncelleme hakkında</text>
+  <text class="t" x="60" y="154">bilgilendirmek isteriz; bu güncelleme <tspan class="bad" text-decoration="underline">kesintisiz ve sağlam</tspan></text>
+  <text class="t" x="60" y="190">bir deneyim sağlamaktadır.</text>
+  <path d="M600 232l0 28m-12-10l12 12l12-12" stroke="#8294b8" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="30" y="270" width="1140" height="170" rx="14" fill="#0f1c1a" stroke="#1d5a45"/>
+  <text class="lab" x="60" y="310" fill="#3ddc97">SONRA · humanizer-turkce</text>
+  <text class="t" x="60" y="362">Merhaba, ağ altyapımızı güncelledik. Bağlantılarınızın artık daha</text>
+  <text class="t" x="60" y="398">kararlı çalışması gerekiyor. Bir aksaklık fark ederseniz bize yazmanız yeterli.</text>
+</svg>

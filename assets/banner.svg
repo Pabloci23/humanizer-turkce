@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="humanizer-turkce: Türkçe metin, bir insan yazmış gibi okunur">
+  <rect width="1280" height="360" fill="#0b1220"/>
+  <g>
+    <rect x="0" y="0" width="1280" height="6" fill="#e30a17"/>
+    <rect x="0" y="6" width="1280" height="3" fill="#ffffff"/>
+    <rect x="0" y="9" width="1280" height="3" fill="#e30a17"/>
+  </g>
+  <g font-family="'DejaVu Sans','Helvetica Neue',Arial,sans-serif">
+    <text x="80" y="150" font-size="76" font-weight="700" fill="#ffffff">humanizer<tspan fill="#ff5470">-turkce</tspan></text>
+    <text x="82" y="205" font-size="30" fill="#c9d4ea">Türkçe metin, bir insan yazmış gibi okunur.</text>
+    <text x="82" y="248" font-size="22" fill="#8294b8">Yapay zekâ dilini siler. Sesini korur.</text>
+    <g font-size="20" font-weight="600">
+      <rect x="80" y="278" width="226" height="42" rx="21" fill="#17213a" stroke="#2c3b61"/>
+      <text x="193" y="306" text-anchor="middle" fill="#c9d4ea">Claude Code skill</text>
+      <rect x="320" y="278" width="110" height="42" rx="21" fill="#17213a" stroke="#2c3b61"/>
+      <text x="375" y="306" text-anchor="middle" fill="#c9d4ea">Türkçe</text>
+      <rect x="444" y="278" width="90" height="42" rx="21" fill="#17213a" stroke="#2c3b61"/>
+      <text x="489" y="306" text-anchor="middle" fill="#c9d4ea">MIT</text>
+    </g>
+  </g>
+  <g transform="translate(930 70)" fill="none" stroke-linecap="round">
+    <rect x="0" y="0" width="270" height="200" rx="14" fill="#101a30" stroke="#2c3b61" stroke-width="2"/>
+    <path d="M28 52H210" stroke="#e30a17" stroke-width="10" opacity=".85"/>
+    <path d="M28 84H240" stroke="#e30a17" stroke-width="10" opacity=".85"/>
+    <path d="M28 116H160" stroke="#e30a17" stroke-width="10" opacity=".85"/>
+    <path d="M28 160H182" stroke="#3ddc97" stroke-width="10"/>
+  </g>
+</svg>
